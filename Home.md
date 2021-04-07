@@ -1,1 +1,1 @@
-Welcome to the eevee-bot-preview wiki!
+follow this to get it to work!
