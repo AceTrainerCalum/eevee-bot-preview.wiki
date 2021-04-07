@@ -6,6 +6,7 @@ if it says powershell then press the down box then press new command prompt.
 
 then type node .
 
+in the terminal it will say bot is online!
 
 
 
